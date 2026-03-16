@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Stock Dependency Mind Map</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Live Stock Dependency Mind Map (OSINT)</h1>
+      <p>Uses SEC filings + Yahoo profile data. Relationships are heuristic and should be manually validated.</p>
+      <form id="stock-form">
+        <input id="ticker" list="ticker-list" placeholder="e.g. AAPL" required />
+        <datalist id="ticker-list"></datalist>
+        <button type="submit">Analyze</button>
+      </form>
+    </header>
+
+    <main>
+      <section id="summary"></section>
+      <section>
+        <svg id="graph" viewBox="0 0 1200 700"></svg>
+      </section>
+      <aside id="details">
+        <h3>Node details</h3>
+        <p>Click any node to inspect relationship evidence.</p>
+      </aside>
+    </main>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

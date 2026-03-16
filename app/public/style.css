@@ -1,0 +1,16 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #0b1220; color: #e9eef7; }
+header { padding: 16px 24px; border-bottom: 1px solid #334; background: #101a30; }
+main { display: grid; grid-template-columns: 2fr 1fr; gap: 12px; padding: 12px; }
+#graph { width: 100%; height: 700px; border: 1px solid #334; background: radial-gradient(#12203f, #0b1220); }
+#summary, #details { background: #111c35; border: 1px solid #334; border-radius: 8px; padding: 12px; }
+#stock-form { display: flex; gap: 8px; }
+input, button { padding: 8px 10px; border-radius: 6px; border: 1px solid #456; background: #0f1a33; color: #fff; }
+button { cursor: pointer; background: #2657e8; border-color: #2657e8; }
+.node-main { fill: #7cc4ff; }
+.node-upstream { fill: #ff9f7c; }
+.node-downstream { fill: #90e39a; }
+.node-mixed { fill: #d4b3ff; }
+.link-upstream { stroke: #ff9f7c; }
+.link-downstream { stroke: #90e39a; }
+.link-mixed { stroke: #d4b3ff; }
+.meta { color: #b9c6dd; font-size: 13px; }

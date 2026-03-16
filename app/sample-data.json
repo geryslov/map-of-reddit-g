@@ -1,0 +1,89 @@
+{
+  "AAPL": {
+    "name": "Apple Inc.",
+    "cik": "0000320193",
+    "exchange": "Nasdaq",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "marketCap": "N/A",
+    "summary": "Apple designs consumer electronics and software, with global manufacturing and distribution partnerships.",
+    "relationships": [
+      {
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor Manufacturing Company Limited",
+        "relationship": "supplier",
+        "why": "Apple relies on TSM for advanced chip manufacturing.",
+        "evidence": ["Industry reports and filings frequently reference foundry dependence for Apple silicon."]
+      },
+      {
+        "ticker": "QCOM",
+        "name": "QUALCOMM Incorporated",
+        "relationship": "supplier",
+        "why": "Apple purchases modem and wireless technology under long-term licensing and supply agreements.",
+        "evidence": ["Public settlement and licensing disclosures describe modem supply relationships."]
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation",
+        "relationship": "customer",
+        "why": "Microsoft buys Apple hardware and distributes software/services on Apple platforms.",
+        "evidence": ["Enterprise device procurement and software distribution partnerships are publicly disclosed."]
+      }
+    ]
+  },
+  "NVDA": {
+    "name": "NVIDIA Corporation",
+    "cik": "0001045810",
+    "exchange": "Nasdaq",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "summary": "NVIDIA develops GPUs and AI platforms and depends on global foundry and packaging capacity.",
+    "relationships": [
+      {
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor Manufacturing Company Limited",
+        "relationship": "supplier",
+        "why": "NVIDIA is fabless and relies on TSM for advanced wafer fabrication.",
+        "evidence": ["NVIDIA filings discuss dependence on third-party foundries."]
+      },
+      {
+        "ticker": "SMCI",
+        "name": "Super Micro Computer, Inc.",
+        "relationship": "customer",
+        "why": "SMCI integrates NVIDIA accelerators into AI servers sold to enterprises.",
+        "evidence": ["Product announcements and earnings calls describe AI server demand tied to NVIDIA GPUs."]
+      }
+    ]
+  },
+  "TSM": {
+    "name": "Taiwan Semiconductor Manufacturing Company Limited",
+    "cik": "0001046179",
+    "exchange": "NYSE",
+    "sector": "Technology",
+    "industry": "Semiconductor Foundry",
+    "summary": "TSMC is a dedicated semiconductor foundry producing chips for fabless and integrated customers.",
+    "relationships": [
+      {
+        "ticker": "ASML",
+        "name": "ASML Holding N.V.",
+        "relationship": "supplier",
+        "why": "TSMC relies on ASML lithography equipment for leading-edge process nodes.",
+        "evidence": ["Foundry capex disclosures consistently emphasize EUV tool dependencies."]
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple Inc.",
+        "relationship": "customer",
+        "why": "Apple is a major customer for advanced-node smartphone and custom silicon chips.",
+        "evidence": ["Market analyses and supply-chain disclosures point to high Apple wafer demand."]
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "relationship": "customer",
+        "why": "NVIDIA purchases high-performance compute wafer capacity from TSMC.",
+        "evidence": ["AI accelerator product cycles rely on outsourced leading-edge fabrication."]
+      }
+    ]
+  }
+}

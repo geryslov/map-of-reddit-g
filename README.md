@@ -89,3 +89,24 @@ pip install scour
 My personal favorite is [Affinity Designer](https://affinity.serif.com/en-us/designer/) -
 it is professional, fast, and affordable. A free alternative to Affinity Designer 
 is [Inkscape](https://inkscape.org/) - unfortunately Inkscape is not particularly fast on my laptop.
+
+## Stock dependency mind map (experimental)
+
+This repo now also includes a live OSINT-based stock relationship visualizer.
+
+Run:
+
+```bash
+npm run mindmap
+```
+
+Then open <http://localhost:4173>.
+
+### Data sources
+
+- SEC company ticker mapping and filings (`data.sec.gov`, `sec.gov` archives)
+- Yahoo Finance quote summary profile endpoint
+
+### Notes
+
+Relationship extraction is heuristic NLP over filing text and should be treated as a research aid, not investment advice.
